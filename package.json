@@ -1,0 +1,12 @@
+{
+  "name": "support-floor-toolkit",
+  "version": "1.0.0",
+  "description": "Chrome extension (MV3): staff-status floor view and order-to-ticket transfer. Sanitized portfolio version.",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

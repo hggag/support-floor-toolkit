@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "Support Floor Toolkit",
+  "version": "1.0.0",
+  "description": "Support-floor toolkit: shows which team members are currently on an order, and transfers an order's data from a dashboard into a helpdesk ticket form.",
+  "permissions": ["storage", "activeTab"],
+  "action": {
+    "default_popup": "employees/popup.html"
+  },
+  "options_page": "employees/options.html",
+  "host_permissions": [
+    "https://dashboard.yourcompany.example.com/*",
+    "https://helpdesk.yourcompany.example.com/*"
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["employees/employees.json"],
+      "matches": ["https://dashboard.yourcompany.example.com/*"]
+    }
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://dashboard.yourcompany.example.com/admin/orders/*",
+        "https://helpdesk.yourcompany.example.com/app/YOUR_PORTAL/ui/requests/add*"
+      ],
+      "js": ["lib/ticket-logic.js", "ticket/content.js"],
+      "all_frames": true
+    },
+    {
+      "matches": ["https://dashboard.yourcompany.example.com/admin/orders*"],
+      "js": ["lib/employee-status.js", "employees/content.js"],
+      "css": ["employees/content.css"]
+    }
+  ]
+}

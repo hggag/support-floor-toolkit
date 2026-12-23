@@ -1,4 +1,4 @@
-# Support Floor Toolkit
+# support-floor-toolkit
 
 [![tests](https://github.com/hggag/support-floor-toolkit/actions/workflows/test.yml/badge.svg)](https://github.com/hggag/support-floor-toolkit/actions/workflows/test.yml)
 

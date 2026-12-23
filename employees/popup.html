@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>حالة الموظفين</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h2>متابعة حالات الموظفين</h2>
+      <button id="manageEmployeesBtn" class="btn btn-primary">إدارة أسماء الموظفين</button>
+    </div>
+
+    <div class="section-title">الموظفون المتواجدون حالياً</div>
+    <div id="activeEmployeesList" class="employee-list"></div>
+  </div>
+  <!-- the matching logic is shared with the on-page widget -->
+  <script src="../lib/employee-status.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>إدارة الموظفين</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f6f9;
+      padding: 30px;
+      margin: 0;
+      color: #333;
+    }
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    h1 {
+      font-size: 20px;
+      color: #1a252f;
+      margin-bottom: 20px;
+      border-bottom: 2px solid #2b569a;
+      padding-bottom: 10px;
+    }
+    .add-box {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    input[type="text"] {
+      flex: 1;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+    button {
+      padding: 10px 18px;
+      background-color: #2b569a;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    button:hover {
+      background-color: #1d3c6d;
+    }
+    .emp-list {
+      list-style: none;
+      padding: 0;
+    }
+    .emp-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px;
+      border-bottom: 1px solid #eee;
+    }
+    .emp-item:last-child {
+      border-bottom: none;
+    }
+    .btn-delete {
+      background-color: #e74c3c;
+      padding: 5px 10px;
+      font-size: 12px;
+    }
+    .btn-delete:hover {
+      background-color: #c0392b;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>إدارة أسماء الموظفين المتواجدين</h1>
+    <div class="add-box">
+      <input type="text" id="employeeNameInput" placeholder="أدخل اسم الموظف الجديد...">
+      <button id="addBtn">إضافة موظف</button>
+    </div>
+    <ul id="employeesContainer" class="emp-list"></ul>
+  </div>
+  <script src="options.js"></script>
+</body>
+</html>
